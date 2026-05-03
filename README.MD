@@ -1,5 +1,5 @@
 # Observability Lab with Nginx, Prometheus, and Grafana
-![alt text](web-view.png)
+![alt text](/images/web-view.png)
 ## Overview
 
 This project documents the process of building a small observability lab using Docker Compose.
@@ -152,7 +152,7 @@ Open the following:
 * Metrics Endpoint: `http://localhost:9113/metrics`
 
 ---
-![alt text](exposed-metrics.png)
+![alt text](/images/exposed-metrics.png)
 
 # Step 7 — Verify Prometheus Scraping
 
@@ -174,7 +174,7 @@ Expected:
 nginx = UP
 
 ```
-![alt text](scrap-data.png)
+![alt text](/images/scrap-data.png)
 
 ---
 
@@ -284,7 +284,7 @@ Possible additions:
 ---
 
 # Outcome
-![alt text](Dashboard.png)
+![alt text](/images/Dashboard.png)
 
 This project demonstrates how to:
 
