@@ -152,6 +152,7 @@ Open the following:
 * Metrics Endpoint: `http://localhost:9113/metrics`
 
 ---
+![alt text](exposed-metrics.png)
 
 # Step 7 — Verify Prometheus Scraping
 
@@ -171,7 +172,9 @@ Expected:
 
 ```text
 nginx = UP
+
 ```
+![alt text](scrap-data.png)
 
 ---
 
